@@ -1,0 +1,9 @@
+# Core dependencies
+pycparser>=2.20
+
+# Development dependencies
+pytest>=6.0
+pytest-cov
+pylint
+flake8
+mypy
